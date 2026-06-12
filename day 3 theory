@@ -1,0 +1,66 @@
+IN-BUILD FUNCTIONS:
+      Their are totally 69 in build functions in python but most frequently used functions are print(),len(),type(),type(),id() and help().
+      example:
+            1.print(): used to printing a statement or used to display the result.
+            2.len(): to find the length of the string or any other data type.
+            3.type(): type  function is used to find which type of function it is or belongs to.
+            4. id(): it shows the memory address
+            5.hepl():used to find any error in the message or delivering the problem.
+
+MATH FUNCTIONS:
+            1.abs(): returns only the number not the sign 
+                     eg: print(abs(-10))
+            2.pow(): it is a exponential
+                     eg: print(pow(2,3))
+                         8
+            3.round(): it helps to round off the limited range of the given number
+                       eg: print(round(3.14231,2))
+                           3.14
+            4.divmod(): returns quotient and reminder
+                       eg: print(divmod(17,5))
+                           (3,2)
+ITERABALES:
+           1. ENEMURATES():
+                  cars=["bmw","mahindra","benz"]
+		  for i,cars in enumerate(cars,start=1):
+                  print(i, cars)
+
+                  1 bmw
+                  2 mahindra
+                  3 benz
+
+
+
+             2.ZIP():
+                   
+                   names=["virat","adb"]
+                   jersey=[18,17]
+                   print(list(zip(names,jersey)))
+
+
+                   [('virat', 18), ('adb', 17)]
+   
+             
+
+             3.MAP():
+          
+                   word=["python","ai"]
+                   upper=list(map(str.upper,word))
+                   print(upper)
+                
+                   [1, 4, 9, 16]
+
+             4. FILTER():
+                    
+                   WORDS=["12","abs","1"]
+                   find=list(filter(str.isdigit,WORDS))
+                   print(find)
+
+                   ['abs']
+
+             5. SORTED():
+                    num=[1,2,34,54,12,87,90,100]
+                    print(sorted(num))
+ 
+                    [1, 2, 12, 34, 54, 87, 90, 100]
+                    
